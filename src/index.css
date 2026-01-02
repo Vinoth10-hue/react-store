@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Base font for entire app */
+body {
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* Hero heading font */
+.font-hero {
+  font-family: "Poppins", system-ui, sans-serif;
+}
